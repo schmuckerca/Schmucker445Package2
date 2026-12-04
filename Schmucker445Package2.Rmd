@@ -1,0 +1,21 @@
+---
+title: "Schmucker445Package"
+author: "Claire Schmucker"
+date: "2026-12-02"
+output: pdf_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+
+library(Schmucker445Package)
+library(ggplot2)
+```
+
+```{r}
+ggplot(data = Flagstaff_Weather, aes(x = DATE, y = TMAX)) +
+  geom_line() +
+  labs(title = "Daily Maximum Temperature at Pulliam Airport Weather Station",
+       x = "Date",
+       y = "Temperature (°F)")
+```
